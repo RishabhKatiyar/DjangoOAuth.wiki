@@ -1,0 +1,2 @@
+1. https://django-oauth-toolkit.readthedocs.io/en/latest/tutorial/tutorial.html
+1. https://django-oauth-toolkit.readthedocs.io/en/0.4.0/rest-framework/getting_started.html#step-4-get-your-token-and-use-your-api
