@@ -1,7 +1,7 @@
 ### # steps ->
 1. python -m venv venv
-1. & X:/.../DjangoRest/venv/Scripts/Activate.ps1
-1. d:\documents\git\djangorest\venv\scripts\python.exe -m pip install --upgrade pip
+1. Activate venv
+1. Upgrade pip if required
 1. pip install -r requirements.txt
 1. python manage.py makemigrations
 1. python manage.py migrate
